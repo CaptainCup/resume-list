@@ -1,5 +1,3 @@
-import type { ProjectFullData } from './types'
-
 export const branches = ['Frontend', 'Backend']
 
 export const skills = {
@@ -58,28 +56,11 @@ export const allSkills = Object.values(skills)
   .map(({ content }) => content)
   .flat()
 
-export const emptyProject: ProjectFullData = {
-  id: 'empty project',
-  name: '',
-  workPeriod: {
-    start: undefined,
-    end: undefined,
-  },
-  description: '',
-  team: [],
-  role: '',
-  tasks: [],
-  results: [],
-  stack: [],
-}
-
-export const projectStatus = ['IN_PROGRESS', 'FINISHED']
-
 export enum ROUTE_NAMES {
-  RESUME_VIEW = 'resume-view',
-  RESUME_EDIT = 'resume-edit',
-  RESUME_LIST = 'resume-list',
-  RESUME_CREATE = 'resume-create',
+  EMPLOYEE_VIEW = 'employee-view',
+  EMPLOYEE_EDIT = 'employee-edit',
+  EMPLOYEE_LIST = 'employee-list',
+  EMPLOYEE_CREATE = 'employee-create',
   PROJECT_VIEW = 'project-view',
   PROJECT_EDIT = 'project-edit',
   PROJECT_LIST = 'project-list',
@@ -106,12 +87,4 @@ export const ROLE_IN_PROJECT_LABEL = {
   [ROLE_IN_PROJECT.DESIGNER]: 'Дизайнер',
   [ROLE_IN_PROJECT.PROJECT_RULER]: 'Руководитель проекта',
   [ROLE_IN_PROJECT.ANALYST]: 'Аналитик',
-}
-
-export const emptyResumeInProject = {
-  id: '',
-  role: undefined,
-  tasks: [],
-  results: [],
-  stack: [],
 }
